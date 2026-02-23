@@ -1,0 +1,25 @@
+import java.util.*;
+class highfreq{
+    public static void main(String[] args){
+        String a="engineering";
+        int max=0;
+        char maxChar=0;
+        
+        for(int i=0;i<a.length();i++){
+            int count =0;
+            for(int j=0;j<a.length();j++){
+                if(a.charAt(i)==a.charAt(j)){
+                    count++;
+                }
+                if(count>max){
+                    maxChar = a.charAt(i);
+                    max=count;
+
+                }
+            }
+            
+        }
+        System.out.println("highfreq letter:  "+maxChar);
+        System.out.println("highfreq:  "+max);
+    }
+}
